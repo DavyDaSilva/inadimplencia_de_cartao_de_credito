@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="660" viewBox="0 0 1440 660" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Fluxo do projeto de análise de inadimplência</title>
+  <desc id="descricao">Dados históricos, preparação e validação, comparação de modelos e apoio à decisão com explicabilidade.</desc>
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1f36"/><stop offset="1" stop-color="#173a5e"/></linearGradient>
+    <filter id="sombra" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dy="10" stdDeviation="10" flood-color="#061522" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="1440" height="660" rx="28" fill="#f3f7fb"/>
+  <rect width="1440" height="205" rx="28" fill="url(#fundo)"/><rect y="165" width="1440" height="40" fill="url(#fundo)"/>
+  <text x="72" y="70" fill="#75e3bd" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2">CIÊNCIA DE DADOS • RISCO DE CRÉDITO</text>
+  <text x="72" y="128" fill="#fff" font-family="Arial,sans-serif" font-size="39" font-weight="700">Da base histórica à decisão de risco</text>
+  <text x="74" y="166" fill="#c4d5e6" font-family="Arial,sans-serif" font-size="19">Um fluxo reproduzível para estimar inadimplência no próximo mês.</text>
+  <g filter="url(#sombra)" fill="#fff">
+    <rect x="60" y="245" width="300" height="250" rx="20"/><rect x="400" y="245" width="300" height="250" rx="20"/>
+    <rect x="740" y="245" width="300" height="250" rx="20"/><rect x="1080" y="245" width="300" height="250" rx="20"/>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <circle cx="105" cy="292" r="23" fill="#e5f7f1"/><text x="105" y="300" text-anchor="middle" fill="#16795c" font-size="20" font-weight="700">01</text>
+    <text x="91" y="352" fill="#142a40" font-size="23" font-weight="700">Base histórica</text><text x="91" y="388" fill="#526579" font-size="17">UCI • 30 mil registros</text><text x="91" y="418" fill="#526579" font-size="17">Pagamentos, faturas</text><text x="91" y="448" fill="#526579" font-size="17">e perfil do cliente</text>
+    <circle cx="445" cy="292" r="23" fill="#e7f1fb"/><text x="445" y="300" text-anchor="middle" fill="#255f94" font-size="20" font-weight="700">02</text>
+    <text x="431" y="352" fill="#142a40" font-size="23" font-weight="700">Preparação</text><text x="431" y="388" fill="#526579" font-size="17">Limpeza e variáveis</text><text x="431" y="418" fill="#526579" font-size="17">Divisão estratificada</text><text x="431" y="448" fill="#526579" font-size="17">e validação cruzada</text>
+    <circle cx="785" cy="292" r="23" fill="#fff3db"/><text x="785" y="300" text-anchor="middle" fill="#9b6710" font-size="20" font-weight="700">03</text>
+    <text x="771" y="352" fill="#142a40" font-size="23" font-weight="700">Modelagem</text><text x="771" y="388" fill="#526579" font-size="17">Regressão logística</text><text x="771" y="418" fill="#526579" font-size="17">Floresta aleatória</text><text x="771" y="448" fill="#526579" font-size="17">e XGBoost</text>
+    <circle cx="1125" cy="292" r="23" fill="#f1eaff"/><text x="1125" y="300" text-anchor="middle" fill="#7251a1" font-size="20" font-weight="700">04</text>
+    <text x="1111" y="352" fill="#142a40" font-size="23" font-weight="700">Decisão explicada</text><text x="1111" y="388" fill="#526579" font-size="17">Limiar por objetivo</text><text x="1111" y="418" fill="#526579" font-size="17">Métricas no teste</text><text x="1111" y="448" fill="#526579" font-size="17">e explicações SHAP</text>
+  </g>
+  <g fill="none" stroke="#38bfa0" stroke-width="5" stroke-linecap="round"><path d="M368 368h23m-10-10 10 10-10 10"/><path d="M708 368h23m-10-10 10 10-10 10"/><path d="M1048 368h23m-10-10 10 10-10 10"/></g>
+  <rect x="60" y="535" width="1320" height="70" rx="17" fill="#e6f4f1"/><circle cx="96" cy="570" r="9" fill="#28a77e"/>
+  <text x="118" y="577" fill="#1b5b4a" font-family="Arial,sans-serif" font-size="18" font-weight="700">Proteções do fluxo:</text>
+  <text x="300" y="577" fill="#315d53" font-family="Arial,sans-serif" font-size="18">limiares escolhidos no treino</text><text x="610" y="577" fill="#8ab6a8" font-family="Arial,sans-serif" font-size="20">•</text>
+  <text x="640" y="577" fill="#315d53" font-family="Arial,sans-serif" font-size="18">teste reservado à avaliação</text><text x="930" y="577" fill="#8ab6a8" font-family="Arial,sans-serif" font-size="20">•</text>
+  <text x="960" y="577" fill="#315d53" font-family="Arial,sans-serif" font-size="18">previsões explicadas com SHAP</text>
+</svg>

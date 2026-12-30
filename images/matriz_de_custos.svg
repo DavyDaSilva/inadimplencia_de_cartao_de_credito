@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Custos hipotéticos dos erros de classificação</title>
+  <desc id="descricao">Falso negativo tem custo ilustrativo de cinco mil reais; falso positivo, duzentos reais.</desc>
+  <rect width="1200" height="430" rx="26" fill="#f5f8fc"/>
+  <text x="56" y="58" fill="#16324f" font-family="Arial,sans-serif" font-size="27" font-weight="700">Dois erros, impactos diferentes</text>
+  <text x="56" y="91" fill="#5c7187" font-family="Arial,sans-serif" font-size="16">Valores hipotéticos para ilustrar a escolha do limiar no projeto.</text>
+  <rect x="56" y="125" width="525" height="220" rx="20" fill="#fff1ef" stroke="#e5a39c" stroke-width="2"/>
+  <circle cx="101" cy="171" r="21" fill="#d6554a"/><text x="101" y="179" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">!</text>
+  <text x="139" y="178" fill="#912e29" font-family="Arial,sans-serif" font-size="18" font-weight="700">FALSO NEGATIVO</text>
+  <text x="86" y="223" fill="#263b50" font-family="Arial,sans-serif" font-size="21" font-weight="700">Inadimplente não sinalizado</text>
+  <text x="86" y="255" fill="#596e82" font-family="Arial,sans-serif" font-size="16">O modelo prevê pagamento, mas ocorre inadimplência.</text>
+  <text x="86" y="310" fill="#a7352f" font-family="Arial,sans-serif" font-size="28" font-weight="700">R$ 5.000</text>
+  <text x="234" y="309" fill="#7d5e5b" font-family="Arial,sans-serif" font-size="15">por erro (hipótese)</text>
+  <rect x="619" y="125" width="525" height="220" rx="20" fill="#fff8e9" stroke="#e7c16e" stroke-width="2"/>
+  <circle cx="664" cy="171" r="21" fill="#cf941e"/><text x="664" y="178" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="700">i</text>
+  <text x="702" y="178" fill="#8b6210" font-family="Arial,sans-serif" font-size="18" font-weight="700">FALSO POSITIVO</text>
+  <text x="649" y="223" fill="#263b50" font-family="Arial,sans-serif" font-size="21" font-weight="700">Cliente adimplente sinalizado</text>
+  <text x="649" y="255" fill="#596e82" font-family="Arial,sans-serif" font-size="16">O modelo prevê inadimplência, mas o cliente pagaria.</text>
+  <text x="649" y="310" fill="#9a6c12" font-family="Arial,sans-serif" font-size="28" font-weight="700">R$ 200</text>
+  <text x="776" y="309" fill="#7d6d4d" font-family="Arial,sans-serif" font-size="15">por erro (hipótese)</text>
+  <text x="56" y="389" fill="#52677d" font-family="Arial,sans-serif" font-size="15">Substitua pelos custos validados para o contexto de uso.</text>
+</svg>
